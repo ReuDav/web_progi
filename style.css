@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+}
+
+figure {
+    margin: 0; /* a figure elemnek van 40px margója ( fúj ne már :C )*/
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* mivel column az elrendezés, most ő fogja
+    vízszintesen az elemeket középre tenni a "justify-content" helyett
+    */
+    img {
+        max-width: 300px;
+    }
+}
