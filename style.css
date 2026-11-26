@@ -1,6 +1,39 @@
 body {
     margin: 0;
 }
+html {
+    scroll-behavior: smooth;
+}
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between; /* logó bal oldalt, linkek jobb oldalt*/
+    align-items: center; /* függőlegesen középre ment a logó és a linkek*/
+    padding: 10px 20px; /* fent-lent: 10px, balra-jobbra: 20px */
+    background-color: beige; 
+    box-sizing: border-box; /* padding bele van számolva a 100px magasságba */
+    nav {
+
+        ul {
+            display: flex;
+            list-style: none; /* nem kell fekete pötty */
+            gap: 15px; /* H É Z A G */
+
+            a {
+                text-decoration: none; /* ne legyen aláhúzva a link */
+                color: black;
+                transition: color 1s;
+            }
+
+            a:hover {
+                color: chartreuse;
+            }
+        }
+
+    }
+}
+
+
 
 figure {
     margin: 0; /* a figure elemnek van 40px margója ( fúj ne már :C )*/
@@ -13,5 +46,28 @@ figure {
     */
     img {
         max-width: 300px;
+        max-height: 300px;
+    }
+}
+
+main {
+    display: flex;
+    justify-content: space-evenly;
+    height: calc( 100vh - 100px ); 
+    /* 100vh: (böngésző magassága) - (navigáció magassága) 100px*/
+    overflow: hidden; /* túlcsorduló tartalom pl: túl magas kép, le lesz vágva*/
+}
+
+#termekek {
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr;*/
+    grid-template-columns: repeat(3, 1fr);
+    
+    justify-items: center;
+    gap: 20px;
+    .termek {
+        img {
+            max-width: 400px;
+        }
     }
 }
